@@ -1,0 +1,330 @@
+html {
+  scroll-behavior: smooth;
+}
+:root{
+    --corprincipal: #257464;
+    --cor: #13131a;
+    --background: #e6e5d7;
+    --borda: 0.1rem solid rgba(255, 255, 255, 0.3);
+    font-size: 10px; 
+    font-family: "Poppins", sans-serif;
+}
+*{
+    margin: 0;
+    padding: 0;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    transition: 0.2s linear;
+}
+body{
+    background-color: var(--background);
+}
+
+section{ /*alterar todas as sections*/
+    padding: 10rem 9rem;
+    margin: 0 auto;
+}
+/*MENU SUPERIOR*/
+.header{ /*menu superior*/
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 99;
+    border-bottom: var(--borda);
+    background-color: rgba(114, 255, 232, 0.3);
+}
+.header:hover{
+    background-color: rgba(130, 255, 234, 0.8);
+    transition: 0.2s ease;
+}
+.header section{ /*section do menu superior*/
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+}
+.navegacao a{ /*links do menu superior*/
+    margin: 0.1rem;
+    font-size: 1.8rem;
+    color: white;
+    margin-right: 20px;
+}
+.navegacao a:hover{
+    color: var(--corprincipal);
+    border-bottom: #77e9d2;
+    padding: 0.5rem;
+    font-size: 2rem;
+}
+/*ESPAÇAMENTO DO TÍTULO DO INÍCIO*/
+.espaço{ /*espaçamento entre as letras de 'COLUNA SCAN' ao passar o mouse em cima do texto*/
+    transition: letter-spacing 0.3s ease;
+}
+.espaço:hover{
+    letter-spacing: 2px;
+}
+.botao{ /*botões padronizados p/o site todo*/
+    background: var(--corprincipal);
+    color: white;
+    padding: 1rem 3rem;
+    font-size: 1.7rem;
+    cursor: pointer;
+    margin-top: 1rem;
+    display: inline-block;
+}
+.botao:hover{
+    letter-spacing: 0.1rem;
+}
+/*PRIMEIRA PÁGINA - INÍCIO*/
+.home-container{ /*imagem de fundo - inicial*/
+    background: url('img_colunaScan/coluna_vertebral_inicio.jpg') no-repeat center center;
+    background-size: cover;
+    background-position: center;
+}
+.home-container section{
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+}
+.content {
+    display: flex; 
+    align-items: center; 
+    background-color: rgba(88, 168, 155, 0.6);
+     gap: 1.5rem; /*não deixar tão colado*/ 
+     padding: 65px 30px;
+}
+.content h3 {
+    color: white;
+    font-size: 5rem; /* tamanho proporcional à tela */
+    text-align: center;
+}
+.content{
+    opacity: 0;
+    transform: translateX(100px);
+    animation: aparecer1 0.6s ease-out forwards;
+}
+@keyframes aparecer1 {
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }  
+.home-container {
+    opacity: 0;
+    transform: translateY(50px);
+    animation: aparecer 1s ease-out forwards;
+  }
+  
+  @keyframes aparecer {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }  
+.content p{
+    color: rgb(0, 0, 0);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 2.2rem;
+    font-weight: 200;
+    line-height: 1.8;
+    padding: 1rem 0;
+}
+.titulo{
+    font-size: 3rem;
+    color: #00c09a;
+    text-transform: uppercase;
+    text-align: center;
+}
+/*GUIA - PASSO A PASSO*/
+.guia .box .box2 {
+    background-color: #3a9683;
+}
+.guia .box{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+    gap: 1.5rem;
+}
+.guia .box .box2{
+    text-align: center;
+    border: var(--borda);
+    padding: 5rem;
+    cursor: pointer;
+}
+.guia .box .box2 h3{
+    color: white;
+    font-size: 2rem;
+    padding: 1rem 0;
+}
+.guia .box .box2 h2{
+    color: white;
+    font-size: 2rem;
+    padding: 0.5rem 0;
+}
+.guia .box .box2 .orientaçao{
+    color: white;
+    font-size: 1.5rem;   
+}
+.guia .box .box2:hover{
+    background-color: rgb(255, 255, 255);
+}
+.guia .box .box2:hover>*{ /*aplica pra tudo LETRAS*/
+    color:#165347;
+}
+.guia .box .box2:hover .icone {
+  filter: invert(1);
+}
+.imagem {
+  width: 200px;
+  height: 200px;
+  object-fit: cover; /* ou "contain", dependendo do efeito desejado */
+  animation: flutuar 5s ease-in-out infinite;
+}
+.guia .box .box2 {
+    opacity: 0;
+    transform: translateY(50px);
+    animation: subir 0.8s ease-out forwards;
+  }
+  
+  /* animação base */
+  @keyframes subir {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+/*GRÁFICOS - RESULTADOS*/
+.resultados .box{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+    gap: 1.5rem;
+}
+.resultados .box .box2{
+    text-align: center;
+    border: var(--borda);
+    padding: 5rem;
+    cursor: pointer;
+    background-color: #f0f0f0;
+}
+.resultados .box .box2 h3{
+    color: #3a9683;
+    font-size: 2rem;
+    padding: 1rem 0;
+}
+.resultados .box .box2 h2{
+    color: #0f6b59;
+    font-size: 2rem;
+    padding: 0.5rem 0;
+}
+.resultados .box .box2 .preço{
+    color: white;
+    font-size: 2.5rem;   
+}
+.resultados .box .box2:hover>*{ /*aplica pra tudo*/
+    color: rgb(32, 32, 32);
+}
+/*CARD*/
+.container { /*container do CARD*/
+  display: flex;
+  justify-content: center; /* ou space-between, space-around, etc. */
+  gap: 20px; /* espaço entre os cards */
+  flex-wrap: wrap; /* permite quebrar linha se não couber */
+}
+.card{
+    display: flex;
+    height: 260px;
+    width: 300px;
+    background-color: #8ecebb;
+    border-radius: 10px;
+    box-shadow: -1rem 0 3rem #000;
+    transition: 0.4s ease-out;
+    position: relative;
+    left: 0px;
+}
+.card:not(:first-child){
+    margin-left: -50px;
+}
+.card:hover{
+    transform: translateY(-20px);
+    transition: 0.4s ease-out;
+     background-color: #c7fcec;
+}
+.card:hover ~ .card{
+    position: relative;
+    left: 50px;
+    transition: 0.4s ease-out;
+}
+.titulo_card{
+    color: #0f6b59;
+    font-weight: 300;
+    position: absolute;
+    left: 20px;
+    top: 15px;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+}
+.bar{
+    position: absolute;
+    top: 100px;
+    left: 20px;
+    height: 50px;
+    width: 150px;
+}
+.imagens_card{
+
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    width: 250px;
+    height: 250px;
+}
+.emails{
+    cursor: pointer;
+}
+.emails:hover{
+    color: #0f6b59;
+}
+@keyframes flutuar{
+    0%, 100%{
+        transform: translateY(0);
+    }
+    50%{
+        transform: translateY(-20px);
+    }
+}
+.footer {
+  background: linear-gradient(to right, #77e9d2, #00c09a);
+  color: #f0f0f0;
+  padding: 2rem 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.footer-container p {
+  margin-bottom: 1rem;
+  font-size: 2rem;
+}
+.footer-links {
+  margin-bottom: 2rem;
+}
+.footer-links a {
+  color: #f0f0f0;
+  margin: 0 3rem;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  font-size: 16px;
+}
+.footer-links a:hover {
+  color: #165347;
+}
+
+

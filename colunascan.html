@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ColunaScan</title>
+    <link rel="icon" href="img_colunaScan/icone_macaquinho.png" type="image/png" />
+    <link rel="stylesheet" href="colunascan.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+   <header class="header"><!--menu superior-->
+    <section>
+    <a href="#">
+        <img src="img_colunaScan/icone_site_macaco.png" class="logotipo" alt="logo">
+    </a>
+
+    <nav class="navegacao">
+        <a href="#">Home</a>
+        <a href="#guia">Guia</a>
+        <a href="#resultados">Resultados</a>
+        <a href="#contato">Contato</a>
+    </nav>
+    </section>
+   </header> 
+
+   <div class="home-container">
+    <section id="#home">
+        <div class="content">
+            <h3 class="espaço">COLUNA
+                SCAN</h3>
+            <p class="parag">Conheça o ColunaScan, um colete inteligente desenvolvido como ferramenta de apoio 
+            para fisioterapeutas no diagnóstico preciso de alterações posturais, permitindo uma avaliação rápida, 
+            segura e não invasiva, otimizando o processo clínico e contribuindo para planos de tratamento mais eficazes.
+            </p>
+        </div>
+    </div>
+ </section>
+
+ <section class="guia" id="guia">
+                <h2 class="titulo">GUIA</h2>
+                <br>
+                <br>
+                <div class="box">
+                    <div class="box2">
+                        <img src="img_colunaScan/icone_fisioterapeuta.png" class="icone">
+                        <h3>1º PASSO</h3>
+                        <h2>Preparação do paciente</h2>
+                        <div class="orientaçao">
+                            <ul>
+                                <li>É recomendado que o profissional médico oriente o paciente a utilizzar roupas mais justas ao corpo;</li><br>
+                                <li>Mantenha o paciente com a coluna reta na vertical e vista o colete;</li><br>
+                                <li>Ajuste-o com os reguladores (alças laterais) para manter o equipamento rente ao corpo.</li><br>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="box2">
+                        <img src="img_colunaScan/icone_sensor.png" class="icone">
+                        <h3>2º PASSO</h3>
+                        <h2>Posicionamento dos sensores</h2>
+                        <div class="orientaçao">
+                            <ul>
+                                <li>Coloque os 5 sensores ao longo da coluna do paciente, alinhando-os corretamente conforme a anatomia da coluna;</li><br>
+                                <li>Verifique se todos os sensores estão bem fixados e em contato adequado com o colete, conforme a orientação.</li><br>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="box2">
+                        <img src="img_colunaScan/icone_zeramento.png" class="icone">
+                        <h3>3º PASSO</h3>
+                        <h2>Zeramento dos sensores</h2>
+                        <div class="orientaçao">
+                            <ul>
+                                <li>Conecte o ESP32 via Wi-Fi e utilize o link do site disponível;</li><br>
+                                <li>Selecione o botão de zeramento para que seja possível efetuar uma leitura mais precisa das informações;</li><br>
+                                <li>Aguarde a confirguração do site de que os sensores foram zerados corretamente nos gráficos.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="box2">
+                        <img src="img_colunaScan/icone_grafico.png" class="icone">
+                        <h3>4º PASSO</h3>
+                        <h2>Resultado do diagnóstico</h2>
+                        <div class="orientaçao">
+                            <ul>
+                                <li>Os resultados serão exibidos no próprio site e são feitos com base nos 5 sensores e a tabela Coob;</li><br>
+                                <li>Junto do resultado terão gráficos de acordo com o caso de cada paciente.</li><br>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+        
+            <section class="resultados" id="resultados">
+                <h2 class="titulo">RESULTADOS</h2>
+                <br>
+                <br>
+                <div class="box">
+                    <div class="box2">
+                        <h3>Interpretação do resultado dos gráficos</h3>
+                        <h2> Uma explicação sobre como ler o gráfico e interpretar os resultados</h2>
+                       <a class="botao">Zeramento</a>
+                    </div>
+                    <div class="box">
+                        <div class="box2">
+                            <h3>Sensores 1 e 2</h3>
+                        </div>
+
+                        <div class="box2">
+                            <h3>Sensores 2 e 3 </h3>
+                        </div>
+
+                        <div class="box2">
+                            <h3>Sensores 3 e 4</h3>
+                        </div>
+
+                        <div class="box2">
+                            <h3>Sensores 4 e 5</h3>
+                        </div>
+
+                        <div class="box2">
+                            <h3>Sensores 5 e 1</h3>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+           <section class="sobre" id="contato">
+            <h2 class="titulo">Nossa Equipe</h2>
+            <br>
+            <br>
+            <div class="container">
+                <div class="card">
+                    <h3 class="titulo_card">Ana Beatriz</h3>
+                    <div class="bar">
+                        <br>
+                        <br>
+                        <a style="display: flex; align-items: center; gap: 8px; font-size: 15px;" class="emails">
+                        <img src="img_colunaScan/email.png" alt="Ícone de email" style="width: 20px; height: 20px;">
+                        E-mail: aninha13465@gmail.com
+                        </a>
+                        <div class="emptybar"></div>
+                        <div class="filledbar"></div>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3 class="titulo_card">Maria Eduarda</h3>
+                    <div class="bar">
+                        <br>
+                        <br>
+                        <a style="display: flex; align-items: center; gap: 8px; font-size: 15px;" class="emails">
+                        <img src="img_colunaScan/email.png" alt="Ícone de email" style="width: 20px; height: 20px;">
+                        E-mail: dudaferreira1113@gmail.com
+                        </a>
+                        <div class="emptybar"></div>
+                        <div class="filledbar"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Rodapé -->
+        <footer class="footer">
+            <div class="footer-container">
+            <p>&copy; 2025 Coluna Scan. Todos os direitos reservados.</p>
+                <div class="footer-links">
+                    <a href="espacial.html">Home</a>
+                    <a href="#guia">Guia</a>
+                    <a href="#contato">Contato</a>
+                </div>
+            </div>
+        </footer>
+</body>
+</html>
